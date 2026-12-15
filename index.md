@@ -22,7 +22,7 @@ Your device’s own backups (iCloud or Google) may include this data, under the 
 
 The Apple Watch app receives your active workout directly from your iPhone. The Live Activity and widgets read it from storage shared only with JAW on your device.
 
-During a workout, the Apple Watch app runs a workout session through Apple Health, so it stays open on your wrist, and shows your heart rate. JAW asks for Health permission to run that session and to read your heart rate during it. Heart rate is shown on the watch only: JAW does not store it, send it to your iPhone or anywhere else, or save anything to Health.
+During a workout, the Apple Watch app runs a workout session through Apple Health, so it stays open on your wrist, and shows your heart rate. JAW asks for Health permission to run that session and to read your heart rate during it. Your watch sends that workout’s heart rate readings to JAW on your iPhone, which stores them with the workout to show its average, lowest and highest heart rate and a chart. They stay on your devices: JAW does not send them anywhere else or save anything to Health, and deleting a workout deletes its heart rate.
 
 Rest timers and workout reminders are local notifications scheduled on your device. JAW does not use push notifications.
 
