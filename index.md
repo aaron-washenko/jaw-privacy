@@ -4,7 +4,7 @@ title: JAW Fitness Privacy Policy
 
 # JAW Fitness Privacy Policy
 
-Updated December 11, 2026
+Updated December 14, 2026
 
 ## Summary
 
@@ -22,11 +22,13 @@ Your device’s own backups (iCloud or Google) may include this data, under the 
 
 The Apple Watch app receives your active workout directly from your iPhone. The Live Activity and widgets read it from storage shared only with JAW on your device.
 
+During a workout, the Apple Watch app runs a workout session through Apple Health, so it stays open on your wrist, and shows your heart rate. JAW asks for Health permission to run that session and to read your heart rate during it. Heart rate is shown on the watch only: JAW does not store it, send it to your iPhone or anywhere else, or save anything to Health.
+
 Rest timers and workout reminders are local notifications scheduled on your device. JAW does not use push notifications.
 
 ## Permissions
 
-JAW asks only for permission to show notifications, and only when you turn on a feature that needs it. It does not use your camera, microphone, contacts, photos or location.
+JAW asks for permission to show notifications, only when you turn on a feature that needs it, and on Apple Watch for Health permission to run a workout session and read your heart rate during it. It does not use your camera, microphone, contacts, photos or location.
 
 ## Deleting your data
 
